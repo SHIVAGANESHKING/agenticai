@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-community
+psycopg2-binary
+langchain-ollama
+python-dotenv
